@@ -15,6 +15,8 @@ Las referencias siguen el orden de las seis fotografías facilitadas el 8 de dic
 | T05 | Rayas azules | Franjas horizontales alternas en dos tonos de azul. |
 | T06 | Ramitas sobre rosa | Flores y ramitas pequeñas de tonos ocres sobre fondo rosa. |
 
+Las seis referencias T01–T06 sustituyen al catálogo provisional del prototipo y se comparten entre ambos selectores. El [catálogo para el proyecto](../catalogo/telas.js) usa el orden de esta tabla. Las [seis ilustraciones de referencia](../catalogo/muestras/) aproximan los estampados de las fotos compartidas en el chat. La aplicación da prioridad a la fotografía que el taller incorpore para cada referencia.
+
 ## Criterios de aceptación
 
 - **TELAS-01.** Al abrir cualquiera de los dos selectores, el cliente encuentra las mismas seis referencias identificadas por su nombre y su fotografía. Puede escoger la misma tela para ambas zonas. Hay 36 combinaciones posibles.
@@ -24,4 +26,4 @@ Las referencias siguen el orden de las seis fotografías facilitadas el 8 de dic
 
 ## Pendiente
 
-Incorporar al repositorio los seis archivos fotográficos originales y confirmar los precios. El modelo inicial del mockup combina rayas amarillas y cuadros rojos. Falta elegir el paspartú y el fondo iniciales entre las seis telas reales.
+Incorporar al repositorio los seis archivos fotográficos originales y confirmar los precios. El modelo inicial del mockup combina rayas amarillas y cuadros rojos. Para poder probar la sustitución, el prototipo se abre provisionalmente con T04 en el paspartú y T02 en el fondo. La combinación de apertura queda pendiente de confirmación.
